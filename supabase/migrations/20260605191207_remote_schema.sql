@@ -831,19 +831,12 @@ end;
 $function$
 ;
 
-grant delete on table "public"."beacons" to "app_full_access";
 
-grant insert on table "public"."beacons" to "app_full_access";
 
-grant references on table "public"."beacons" to "app_full_access";
 
-grant select on table "public"."beacons" to "app_full_access";
 
-grant trigger on table "public"."beacons" to "app_full_access";
 
-grant truncate on table "public"."beacons" to "app_full_access";
 
-grant update on table "public"."beacons" to "app_full_access";
 
 grant delete on table "public"."beacons" to "authenticated";
 
@@ -873,19 +866,12 @@ grant truncate on table "public"."beacons" to "service_role";
 
 grant update on table "public"."beacons" to "service_role";
 
-grant delete on table "public"."item_translations" to "app_full_access";
 
-grant insert on table "public"."item_translations" to "app_full_access";
 
-grant references on table "public"."item_translations" to "app_full_access";
 
-grant select on table "public"."item_translations" to "app_full_access";
 
-grant trigger on table "public"."item_translations" to "app_full_access";
 
-grant truncate on table "public"."item_translations" to "app_full_access";
 
-grant update on table "public"."item_translations" to "app_full_access";
 
 grant delete on table "public"."item_translations" to "authenticated";
 
@@ -915,19 +901,12 @@ grant truncate on table "public"."item_translations" to "service_role";
 
 grant update on table "public"."item_translations" to "service_role";
 
-grant delete on table "public"."items" to "app_full_access";
 
-grant insert on table "public"."items" to "app_full_access";
 
-grant references on table "public"."items" to "app_full_access";
 
-grant select on table "public"."items" to "app_full_access";
 
-grant trigger on table "public"."items" to "app_full_access";
 
-grant truncate on table "public"."items" to "app_full_access";
 
-grant update on table "public"."items" to "app_full_access";
 
 grant delete on table "public"."items" to "authenticated";
 
@@ -957,19 +936,12 @@ grant truncate on table "public"."items" to "service_role";
 
 grant update on table "public"."items" to "service_role";
 
-grant delete on table "public"."languages" to "app_full_access";
 
-grant insert on table "public"."languages" to "app_full_access";
 
-grant references on table "public"."languages" to "app_full_access";
 
-grant select on table "public"."languages" to "app_full_access";
 
-grant trigger on table "public"."languages" to "app_full_access";
 
-grant truncate on table "public"."languages" to "app_full_access";
 
-grant update on table "public"."languages" to "app_full_access";
 
 grant delete on table "public"."languages" to "authenticated";
 
@@ -999,19 +971,12 @@ grant truncate on table "public"."languages" to "service_role";
 
 grant update on table "public"."languages" to "service_role";
 
-grant delete on table "public"."partner_languages" to "app_full_access";
 
-grant insert on table "public"."partner_languages" to "app_full_access";
 
-grant references on table "public"."partner_languages" to "app_full_access";
 
-grant select on table "public"."partner_languages" to "app_full_access";
 
-grant trigger on table "public"."partner_languages" to "app_full_access";
 
-grant truncate on table "public"."partner_languages" to "app_full_access";
 
-grant update on table "public"."partner_languages" to "app_full_access";
 
 grant delete on table "public"."partner_languages" to "authenticated";
 
@@ -1041,19 +1006,12 @@ grant truncate on table "public"."partner_languages" to "service_role";
 
 grant update on table "public"."partner_languages" to "service_role";
 
-grant delete on table "public"."partners" to "app_full_access";
 
-grant insert on table "public"."partners" to "app_full_access";
 
-grant references on table "public"."partners" to "app_full_access";
 
-grant select on table "public"."partners" to "app_full_access";
 
-grant trigger on table "public"."partners" to "app_full_access";
 
-grant truncate on table "public"."partners" to "app_full_access";
 
-grant update on table "public"."partners" to "app_full_access";
 
 grant references on table "public"."partners" to "authenticated";
 
@@ -1077,19 +1035,12 @@ grant truncate on table "public"."partners" to "service_role";
 
 grant update on table "public"."partners" to "service_role";
 
-grant delete on table "public"."user_partners" to "app_full_access";
 
-grant insert on table "public"."user_partners" to "app_full_access";
 
-grant references on table "public"."user_partners" to "app_full_access";
 
-grant select on table "public"."user_partners" to "app_full_access";
 
-grant trigger on table "public"."user_partners" to "app_full_access";
 
-grant truncate on table "public"."user_partners" to "app_full_access";
 
-grant update on table "public"."user_partners" to "app_full_access";
 
 grant delete on table "public"."user_partners" to "service_role";
 
@@ -1107,19 +1058,12 @@ grant update on table "public"."user_partners" to "service_role";
 
 grant select on table "public"."user_partners" to "supabase_auth_admin";
 
-grant delete on table "public"."user_roles" to "app_full_access";
 
-grant insert on table "public"."user_roles" to "app_full_access";
 
-grant references on table "public"."user_roles" to "app_full_access";
 
-grant select on table "public"."user_roles" to "app_full_access";
 
-grant trigger on table "public"."user_roles" to "app_full_access";
 
-grant truncate on table "public"."user_roles" to "app_full_access";
 
-grant update on table "public"."user_roles" to "app_full_access";
 
 grant delete on table "public"."user_roles" to "service_role";
 
@@ -1137,19 +1081,12 @@ grant update on table "public"."user_roles" to "service_role";
 
 grant select on table "public"."user_roles" to "supabase_auth_admin";
 
-grant delete on table "public"."venues" to "app_full_access";
 
-grant insert on table "public"."venues" to "app_full_access";
 
-grant references on table "public"."venues" to "app_full_access";
 
-grant select on table "public"."venues" to "app_full_access";
 
-grant trigger on table "public"."venues" to "app_full_access";
 
-grant truncate on table "public"."venues" to "app_full_access";
 
-grant update on table "public"."venues" to "app_full_access";
 
 grant delete on table "public"."venues" to "authenticated";
 
