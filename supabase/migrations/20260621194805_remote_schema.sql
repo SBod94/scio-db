@@ -1,6 +1,7 @@
 alter table "public"."items" drop constraint "items_source_status_check";
 
 drop function if exists "public"."set_item"(p_item_id bigint, p_title text, p_description text);
+drop function if exists "public"."set_item"(p_item_id bigint, p_title text, p_description text, p_created_by text);
 
 alter table "public"."items" add constraint "items_source_status_check" CHECK (((source_status)::text = ANY ((ARRAY['edit'::character varying, 'pending'::character varying, 'translating'::character varying, 'translated'::character varying, 'archived'::character varying])::text[]))) not valid;
 
@@ -177,7 +178,7 @@ end;
 $function$
 ;
 
-CREATE OR REPLACE FUNCTION public.set_item(p_item_id bigint, p_title text, p_description text)
+CREATE OR REPLACE FUNCTION public.set_item(p_item_id bigint, p_title text, p_description text, p_created_by text)
  RETURNS void
  LANGUAGE plpgsql
 AS $function$
@@ -193,7 +194,7 @@ begin
   update public.item_translations it
      set is_active = false,
          created_at = now(),
-         created_by = 'admin'
+         created_by = p_created_by
    where it.item_id = p_item_id
      and it.language = v_lang
      and it.is_active = true;
@@ -203,7 +204,7 @@ begin
   )
   values (
     p_item_id, v_lang, p_title, p_description,
-    true, now(), 'admin'
+    true, now(), p_created_by
   );
 end;
 $function$
